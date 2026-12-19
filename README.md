@@ -1,64 +1,83 @@
-# Hi 👋 Buddy's, I'm Nithveen Kavi  
+# Hi, I'm Nithveen Kavi P
 
-### Programmer, Student & Startup Founder  
+**Software Developer · AI & Machine Learning Undergraduate · Founder & CEO, EFLABS Group**
 
-I'm passionate about programming, software engineering, and machine learning. I focus on learning and improving my skills in Python, HTML, CSS, MySQL, and more. My goal is to become a highly qualified professional in technology and programming.  
+I am pursuing a B.Sc. in Computer Science with a specialisation in Artificial Intelligence and Machine Learning at SRM Institute of Science and Technology, Ramapuram (2027). I enjoy building intelligent applications, designing backend systems, and turning ideas into practical software products.
 
-- 🌍 Based in **India**  
-- ✉️ Personal Email: [kavi.erebe@gmail.com](mailto:kavi.erebe@gmail.com)  
-- 🚀 Official Email (EFLabs): [eflabs.kavi@gmail.com](mailto:eflabs.kavi@gmail.com)  
-- 🧠 Currently learning **Artificial Intelligence, Machine Learning, and Full Stack Development**  
-- 🤝 Open to collaborating on **interesting projects**  
-- 🚀 Founder & CEO of **EFLabs**, a freelancing company working on tender projects, focusing on web development, Android development, AI, and ML.  
+My work spans software engineering, applied AI, mobile development, and security-focused projects. I am particularly interested in how reliable architecture, data, and machine learning can work together to solve real problems.
 
-### Connect with EFLabs  
-- 📷 Instagram: [kavi.exe](https://www.instagram.com/kavi.exe/)  
-- 🟦 Discord: [EFLabs Community](https://discord.gg/r4hjXK5SeW)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/nithveenkavi/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=flat-square)](https://eflabs.in/founder.html)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square)](mailto:nithveen.offical@gmail.com)
 
+## What I'm working on
 
----
+- **Backend engineering:** REST APIs, authentication, database design, modular service architecture and containerised applications.
+- **Applied AI:** machine learning, deep learning, speech processing, NLP, computer vision and retrieval-augmented generation.
+- **Product development:** building end-to-end software, from architecture to implementation.
+- **Continuous learning:** system design, cloud infrastructure, secure software development and cybersecurity.
 
-### Mission Statement  
-At **EFLabs**, we strive to deliver cutting-edge technological solutions while fostering innovation, learning, and collaboration among aspiring developers.
----
+## Selected projects
 
-### Tools & Technologies  
+| Project | Technical focus |
+| --- | --- |
+| [TiEng Voice (EFTranscribe)](https://github.com/erebekavi/EFTranscribe) | Aarai's voice-to-text and text-refinement application for Indian languages and English. React Native/Android, FastAPI, PostgreSQL, Sarvam AI, OpenRouter and REST session management, with a native Kotlin floating microphone. |
+| [Dual-Branch Encrypted Traffic Detection](https://github.com/erebekavi/dual-branch-encrypted-traffic-detection) | Deep learning for encrypted network traffic analysis and zero-day anomaly detection, combining temporal and statistical features with SHAP-based interpretability. |
+| [AstroVision](https://github.com/erebekavi/AstroVision) | Collaborative astronomy and AI project for classifying celestial objects using JWST FITS data and CNNs; work includes FITS-to-HDF5 data processing. [Upstream repository](https://github.com/manasibaranidharan/AstroVision). |
+| [EFLABS Cyber Lab — ESP32](https://github.com/erebekavi/EFLABS-Cyber-Lab-ESP32-Multi-Feature-IoT-Interface) | Embedded IoT interface with an OLED display, physical controls, Wi-Fi and BLE scanning, channel analysis and signal monitoring. |
+| [MedQA MLP BP](https://github.com/erebekavi/MedQA_MLP_BP) | Experimental medical question-answering model using TF-IDF, a multilayer perceptron and backpropagation on PubMedQA. |
+| [RAG Model](https://github.com/erebekavi/RAG_MODEL) | LLM-based financial statement analysis using retrieval-augmented generation. |
+| [AURA-AI](https://github.com/erebekavi/AURA-AI-Smart-Campus-Humanoid-Robot) | Smart-campus robotics project exploring computer vision, speech recognition, ultrasonic sensing, Raspberry Pi and Arduino. |
+| [Railway Wildlife Collision Prevention](https://github.com/erebekavi/Railway-Wildlife-Collision-Prevention-System--RWCP-S-) | Railway safety system concept using computer vision, IoT, edge computing and real-time risk analysis. |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)  
+[Explore all repositories →](https://github.com/erebekavi?tab=repositories)
 
----
+## Technical stack
 
-### Fun Fact  
-> "Code is like humor. When you have to explain it, it’s bad."
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+| Area | Technologies and concepts |
+| --- | --- |
+| Languages | Python, Java, C++, JavaScript, TypeScript, SQL, Bash |
+| Backend & APIs | FastAPI, REST APIs, JWT authentication, Alembic, NGINX |
+| Web & mobile | Next.js, React, React Native, Flutter, Android, HTML5, CSS3 |
+| AI & ML | TensorFlow, NumPy, machine learning, CNNs, NLP, computer vision, generative AI, RAG |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis, Firebase |
+| Infrastructure & tools | Docker, Git, GitHub, Linux, Postman, Android Studio, VS Code, Figma |
+| Security & IoT | Network fundamentals, secure coding, web security, ESP32, Raspberry Pi, Arduino |
 
-### Call-to-Action  
-**Let's Build Something Amazing Together!**  
-Reach out to me via email or join the [EFLabs Discord Community](https://discord.gg/xep3XkSpEx).  
+**Currently exploring:** system design, CI/CD, AWS, Google Cloud and defensive security practices.
 
----
+## Professional journey
 
----
+### Founder & CEO — [EFLABS Group](https://eflabs.in/)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=erebekavi&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=erebekavi&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+Building and leading technology initiatives centred on software engineering, AI applications, and digital product development. My role combines technical implementation, product planning, and team collaboration.
 
-###
+I also contribute to practical technology learning through EFAcademy as its co-founder and have served as a resource person for hands-on AI and machine learning workshops.
 
-<img align="center" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXIxZzR0MWZsanVqNTRmNWFjaTF4Y2ZnOWJpcmJrMGgwNG9wYTl2cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Q3pp9Y6LxBvoI/giphy.gif"  />
+### Education
 
-###
+**SRM Institute of Science and Technology, Ramapuram**  
+B.Sc. Computer Science — Artificial Intelligence and Machine Learning  
+Expected graduation: 2027
 
+### Recognition
 
+- Young Entrepreneur Award — Sri Venkateswara Montessori Teachers Training School (SVMTTS).
+- Recognition for official website development — SVMTTS.
+- Founder of EFLABS Group, an MSME/Udyam-registered micro enterprise.
 
+## Let's connect
+
+I am open to software engineering, backend development and AI/ML internship opportunities, as well as technical collaborations.
+
+- [LinkedIn](https://www.linkedin.com/in/nithveenkavi/)
+- [Founder profile and portfolio](https://eflabs.in/founder.html)
+- [Email](mailto:nithveen.offical@gmail.com)
